@@ -49,7 +49,7 @@ jobs:
         NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
       run: mvn -B clean install site --file pom.xml
 
-    - uses: codecov/codecov-action@v7.1.1
+    - uses: codecov/codecov-action@v7.2.0
       if: github.actor != 'dependabot[bot]'
       with:
         token: ${{ secrets.CODECOV_TOKEN }} 
