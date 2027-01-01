@@ -1,0 +1,2021 @@
+<?xml version="1.0"?>
+<analysis xmlns="https://jeremylong.github.io/DependencyCheck/dependency-check.4.1.xsd"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="https://jeremylong.github.io/DependencyCheck/dependency-check.4.1.xsd
+                              https://dependency-check.github.io/DependencyCheck/dependency-check.4.1.xsd">
+    <scanInfo>
+        <engineVersion>13.1.0</engineVersion>
+        <dataSource>
+            <name>NVD API Last Checked</name>
+            <timestamp>2027-01-01T11:58:02Z</timestamp>
+        </dataSource>
+        <dataSource>
+            <name>NVD API Last Modified</name>
+            <timestamp>2027-01-01T11:17:45Z</timestamp>
+        </dataSource>
+    </scanInfo>
+    <projectInfo>
+        <name>Parameters for Java</name>
+        <groupID>uk.co.spudsoft</groupID>
+        <artifactID>params4j</artifactID>
+        <version>0.2.12</version>
+        <reportDate>2027-01-01T14:36:26.072580191Z</reportDate>
+        <credits>This product uses the NVD API but is not endorsed or certified by the NVD. This report contains data retrieved from the National Vulnerability Database: https://nvd.nist.gov, Github Advisory Database (via NPM Audit API): https://github.com/advisories/, and the RetireJS community.</credits>
+    </projectInfo>
+    <dependencies>
+        <dependency isVirtual="false">
+            <fileName>jackson-annotations-2.23.jar</fileName>
+            <filePath>/home/runner/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.23/jackson-annotations-2.23.jar</filePath>
+            <md5>78850750b7547966b8257217f9bd163d</md5>
+            <sha1>cce49304a57c900364a727847c98993ca332b7d5</sha1>
+            <sha256>e5b60c3088e0887b290ff9226394354589a1dad583743944b7f5538661056b4c</sha256>
+            <license>The Apache Software License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0.txt</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.1</reference>
+            </includedBy>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>1.8</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.core.jackson-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor</name>
+                    <value>FasterXML</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor-Id</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>Jackson-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-parent</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-groupid</name>
+                    <value>com.fasterxml.jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>FasterXML/jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>hint analyzer</source>
+                    <name>product</name>
+                    <value>java8</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>hint analyzer</source>
+                    <name>product</name>
+                    <value>modules</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>1.8</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>Jackson-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.core.jackson-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Title</name>
+                    <value>Jackson-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>Jackson-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-parent</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-groupid</name>
+                    <value>com.fasterxml.jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>FasterXML/jackson</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>2.23</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Version</name>
+                    <value>2.23</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>2.23</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.23</id>
+                </package>
+                <vulnerabilityIds confidence="HIGHEST">
+                    <id>cpe:2.3:a:fasterxml:jackson-core:2.23:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Afasterxml%3Ajackson-core%3A2.23%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                </vulnerabilityIds>
+                <vulnerabilityIds confidence="LOW">
+                    <id>cpe:2.3:a:fasterxml:jackson-modules-java8:2.23:*:*:*:*:*:*:*</id>
+                </vulnerabilityIds>
+            </identifiers>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>jackson-core-2.23.1.jar</fileName>
+            <filePath>/home/runner/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.23.1/jackson-core-2.23.1.jar</filePath>
+            <md5>116e2833a25412f06df3583b196f3bb8</md5>
+            <sha1>9470184a9accb0f69632df10f3fc39dd49b53b8a</sha1>
+            <sha256>1c12e69c46a89eef0d503b7e34bf9c9571e7e1d1b01e700b64bfea6f09c9b0c2</sha256>
+            <license>The Apache Software License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0.txt</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.1</reference>
+            </includedBy>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-core</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>base</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>com</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>com</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>core</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>core</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>core</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>1.8</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson-core</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.core.jackson-core</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor</name>
+                    <value>FasterXML</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor-Id</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-core</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-core</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>Jackson-core</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-base</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-groupid</name>
+                    <value>com.fasterxml.jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>FasterXML/jackson-core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>hint analyzer</source>
+                    <name>product</name>
+                    <value>java8</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>hint analyzer</source>
+                    <name>product</name>
+                    <value>modules</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>base</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>com</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>com</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>com</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>core</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>1.8</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson-core</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>Jackson-core</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.core.jackson-core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Title</name>
+                    <value>Jackson-core</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>Jackson-core</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-base</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-groupid</name>
+                    <value>com.fasterxml.jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>FasterXML/jackson-core</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Bundle-Version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>2.23.1</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/com.fasterxml.jackson.core/jackson-core@2.23.1</id>
+                </package>
+                <vulnerabilityIds confidence="HIGHEST">
+                    <id>cpe:2.3:a:fasterxml:jackson-core:2.23.1:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Afasterxml%3Ajackson-core%3A2.23.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                </vulnerabilityIds>
+                <vulnerabilityIds confidence="LOW">
+                    <id>cpe:2.3:a:fasterxml:jackson-modules-java8:2.23.1:*:*:*:*:*:*:*</id>
+                </vulnerabilityIds>
+            </identifiers>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>jackson-databind-2.23.1.jar</fileName>
+            <filePath>/home/runner/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.23.1/jackson-databind-2.23.1.jar</filePath>
+            <md5>9bca38d0633c04781d5f184587f3d6fa</md5>
+            <sha1>8296bc46fd86d986e0242fe396f07a9663fb8073</sha1>
+            <sha256>cf26cec378c03dd1608031508327240b1c639d12d0a9d1570120ce4c5e3cfb14</sha256>
+            <license>The Apache Software License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0.txt</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/uk.co.spudsoft/params4j@0.2.12</reference>
+            </includedBy>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>databind</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>databind</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>databind</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>1.8</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.core.jackson-databind</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor</name>
+                    <value>FasterXML</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor-Id</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-base</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-groupid</name>
+                    <value>com.fasterxml.jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>FasterXML/jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>hint analyzer</source>
+                    <name>product</name>
+                    <value>java8</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>hint analyzer</source>
+                    <name>product</name>
+                    <value>modules</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>databind</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>databind</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>1.8</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.core.jackson-databind</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Title</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.core</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>jackson-databind</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-base</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-groupid</name>
+                    <value>com.fasterxml.jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>FasterXML/jackson</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Bundle-Version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>2.23.1</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.23.1</id>
+                </package>
+                <vulnerabilityIds confidence="HIGHEST">
+                    <id>cpe:2.3:a:fasterxml:jackson-core:2.23.1:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Afasterxml%3Ajackson-core%3A2.23.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                </vulnerabilityIds>
+                <vulnerabilityIds confidence="HIGHEST">
+                    <id>cpe:2.3:a:fasterxml:jackson-databind:2.23.1:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Afasterxml%3Ajackson-databind%3A2.23.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                </vulnerabilityIds>
+                <vulnerabilityIds confidence="LOW">
+                    <id>cpe:2.3:a:fasterxml:jackson-modules-java8:2.23.1:*:*:*:*:*:*:*</id>
+                </vulnerabilityIds>
+            </identifiers>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>jackson-dataformat-yaml-2.23.1.jar</fileName>
+            <filePath>/home/runner/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.23.1/jackson-dataformat-yaml-2.23.1.jar</filePath>
+            <md5>9673f152dabae2a27bea8726c43413ee</md5>
+            <sha1>63335cbf4eabceab10c879d5b3742749269d1a18</sha1>
+            <sha256>4859c885aa21d9b2ef973861070d29415de0e3c173a87ddc5405a2f3a63cd117</sha256>
+            <license>https://www.apache.org/licenses/LICENSE-2.0.txt</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/uk.co.spudsoft/params4j@0.2.12</reference>
+            </includedBy>
+            <relatedDependencies>
+                <relatedDependency>
+                    <fileName>jackson-dataformat-properties-2.23.1.jar</fileName>
+                    <filePath>/home/runner/.m2/repository/com/fasterxml/jackson/dataformat/jackson-dataformat-properties/2.23.1/jackson-dataformat-properties-2.23.1.jar</filePath>
+                    <sha256>ed9a8e723f9e02ae5f43fb2ee8db2daaaa8545149ac15ae8f686d8fe0f82f1f2</sha256>
+                    <sha1>6dd3fdf1c467d91c8cfe3cd48cbb917cfb8ec4ba</sha1>
+                    <md5>1dabaaddb64cd1fc4a3c1ced90f9faad</md5>
+                    <identifiers>
+                        <package>
+                            <id>pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-properties@2.23.1</id>
+                        </package>
+                    </identifiers>
+                </relatedDependency>
+            </relatedDependencies>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-dataformat-yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>dataformat</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>dataformat</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>dataformat</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>17</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson-dataformats-text</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.dataformat.jackson-dataformat-yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor</name>
+                    <value>FasterXML</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor-Id</name>
+                    <value>com.fasterxml.jackson.dataformat</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-dataformat-yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-dataformat-yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.dataformat</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>Jackson-dataformat-YAML</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-dataformats-text</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>FasterXML/jackson-dataformats-text</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-dataformat-yaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>dataformat</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>dataformat</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>17</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson-dataformats-text</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>Jackson-dataformat-YAML</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.dataformat.jackson-dataformat-yaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Title</name>
+                    <value>Jackson-dataformat-YAML</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-dataformat-yaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.dataformat</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>Jackson-dataformat-YAML</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-dataformats-text</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>FasterXML/jackson-dataformats-text</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Bundle-Version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>2.23.1</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.23.1</id>
+                </package>
+                <vulnerabilityIds confidence="HIGHEST">
+                    <id>cpe:2.3:a:fasterxml:jackson-dataformat-xml:2.23.1:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Afasterxml%3Ajackson-dataformat-xml%3A2.23.1%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                </vulnerabilityIds>
+            </identifiers>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>jackson-datatype-jsr310-2.23.1.jar</fileName>
+            <filePath>/home/runner/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.23.1/jackson-datatype-jsr310-2.23.1.jar</filePath>
+            <md5>31a1320c60541896bac68a819de359d4</md5>
+            <sha1>c060cb6e9bfda29a65450c531413d79d11d86b1b</sha1>
+            <sha256>fbc23ad6b34329ca7a7722e0f6d8a646d619e0f561f5b102ff36f8a99a8ad2c5</sha256>
+            <license>http://www.apache.org/licenses/LICENSE-2.0.txt</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/uk.co.spudsoft/params4j@0.2.12</reference>
+            </includedBy>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>datatype</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>datatype</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>datatype</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jsr310</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jsr310</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jsr310</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>1.8</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson-modules-java8/jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.datatype.jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor</name>
+                    <value>FasterXML</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Implementation-Vendor-Id</name>
+                    <value>com.fasterxml.jackson.datatype</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.datatype</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>Jackson datatype: JSR310</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-modules-java8</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-groupid</name>
+                    <value>com.fasterxml.jackson.module</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>datatype</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>datatype</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>datatype</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>fasterxml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jackson</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jsr310</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jsr310</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>jsr310</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>1.8</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>https://github.com/FasterXML/jackson-modules-java8/jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>Jackson datatype: JSR310</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>com.fasterxml.jackson.datatype.jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Title</name>
+                    <value>Jackson datatype: JSR310</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jackson-datatype-jsr310</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.fasterxml.jackson.datatype</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>Jackson datatype: JSR310</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>jackson-modules-java8</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-groupid</name>
+                    <value>com.fasterxml.jackson.module</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Bundle-Version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Version</name>
+                    <value>2.23.1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>2.23.1</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.23.1</id>
+                </package>
+                <vulnerabilityIds confidence="LOW">
+                    <id>cpe:2.3:a:fasterxml:jackson-modules-java8:2.23.1:*:*:*:*:*:*:*</id>
+                </vulnerabilityIds>
+            </identifiers>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>jsr305-3.0.2.jar</fileName>
+            <filePath>/home/runner/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar</filePath>
+            <md5>dd83accb899363c32b07d7a1b2e4ce40</md5>
+            <sha1>25ea2e8b0c338a877313bd4672d3fe056ea78f0d</sha1>
+            <sha256>766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7</sha256>
+            <license>The Apache Software License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/com.github.spotbugs/spotbugs-annotations@4.10.5</reference>
+            </includedBy>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jsr305</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>org.jsr-305</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jsr305</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jsr305</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.google.code.findbugs</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>FindBugs-jsr305</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>http://findbugs.sourceforge.net/</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>jsr305</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>FindBugs-jsr305</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>org.jsr-305</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>jsr305</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.google.code.findbugs</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>FindBugs-jsr305</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>http://findbugs.sourceforge.net/</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>3.0.2</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Bundle-Version</name>
+                    <value>3.0.2</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>3.0.2</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/com.google.code.findbugs/jsr305@3.0.2</id>
+                </package>
+            </identifiers>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>slf4j-api-2.1.0-alpha1.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/slf4j/slf4j-api/2.1.0-alpha1/slf4j-api-2.1.0-alpha1.jar</filePath>
+            <md5>22d0512f94f321721b28b3365b2d7ea1</md5>
+            <sha1>4e2525fc4327cc553c52e3937427c7cf2114735f</sha1>
+            <sha256>9ab7ffa646202b499d05995a3ec82f31bccb7a50345c1514d8cb42ec8ccea353</sha256>
+            <license>http://www.opensource.org/licenses/mit-license.php</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/uk.co.spudsoft/params4j@0.2.12</reference>
+            </includedBy>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>slf4j-api</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>slf4j</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>slf4j</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>slf4j</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>21</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>http://www.slf4j.org</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>slf4j.api</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>slf4j-api</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>slf4j-api</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>org.slf4j</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>SLF4J API Module</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>slf4j-parent</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>http://www.slf4j.org</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>slf4j-api</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>slf4j</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>slf4j</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>slf4j</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>21</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-docurl</name>
+                    <value>http://www.slf4j.org</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>SLF4J API Module</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>slf4j.api</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Title</name>
+                    <value>slf4j-api</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>slf4j-api</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>org.slf4j</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>SLF4J API Module</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>parent-artifactid</name>
+                    <value>slf4j-parent</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>http://www.slf4j.org</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Implementation-Version</name>
+                    <value>2.1.0-alpha1</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>2.1.0-alpha1</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/org.slf4j/slf4j-api@2.1.0-alpha1</id>
+                </package>
+            </identifiers>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>snakeyaml-2.5.jar</fileName>
+            <filePath>/home/runner/.m2/repository/org/yaml/snakeyaml/2.5/snakeyaml-2.5.jar</filePath>
+            <md5>8d3b7581db5c7620db55183f33a4f2ad</md5>
+            <sha1>2d53ddec134280cb384c1e35d094e5f71c1f2316</sha1>
+            <sha256>e6682acf1ace77508ef13649cbf4f8d09d2cf5457bdb61d25ffb6ac0233d78dd</sha256>
+            <license>Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0.txt</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-yaml@2.23.1</reference>
+            </includedBy>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>org</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>org</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>11</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>org.yaml.snakeyaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>org.yaml</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>SnakeYAML</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>https://bitbucket.org/snakeyaml/snakeyaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>org</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>org</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>jar</source>
+                    <name>package name</name>
+                    <value>yaml</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>build-jdk-spec</name>
+                    <value>11</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>SnakeYAML</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>org.yaml.snakeyaml</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>multi-release</name>
+                    <value>true</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>snakeyaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>org.yaml</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>SnakeYAML</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>https://bitbucket.org/snakeyaml/snakeyaml</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>2.5</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>2.5</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/org.yaml/snakeyaml@2.5</id>
+                </package>
+                <vulnerabilityIds confidence="HIGHEST">
+                    <id>cpe:2.3:a:snakeyaml_project:snakeyaml:2.5:*:*:*:*:*:*:*</id>
+                    <url>https://nvd.nist.gov/vuln/search?sortOrder=3&amp;sortDirection=2&amp;cpeFilterMode=applicability&amp;resultType=records&amp;cpeName=cpe%3A2.3%3Aa%3Asnakeyaml_project%3Asnakeyaml%3A2.5%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A%3A%2A</url>
+                </vulnerabilityIds>
+            </identifiers>
+        </dependency>
+        <dependency isVirtual="false">
+            <fileName>spotbugs-annotations-4.10.5.jar</fileName>
+            <filePath>/home/runner/.m2/repository/com/github/spotbugs/spotbugs-annotations/4.10.5/spotbugs-annotations-4.10.5.jar</filePath>
+            <md5>1252eef45ba52209b89fe0203bf9a633</md5>
+            <sha1>5cf6042318b3d7c43fa159dd86796fc8cc31bb3c</sha1>
+            <sha256>2f28af17ad61a7daad0f3df070198c4a5807d3ffd98a5408f670cd19fc2dce84</sha256>
+            <license>GNU LESSER GENERAL PUBLIC LICENSE, Version 2.1: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html</license>
+            <projectReferences>
+                <projectReference>Parameters for Java:compile</projectReference>
+            </projectReferences>
+            <includedBy>
+                <reference>pkg:maven/uk.co.spudsoft/params4j@0.2.12</reference>
+            </includedBy>
+            <evidenceCollected>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>spotbugs-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>automatic-module-name</name>
+                    <value>com.github.spotbugs.annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-requiredexecutionenvironment</name>
+                    <value>JavaSE-1.8</value>
+                </evidence>
+                <evidence type="vendor" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>spotbugs-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>spotbugs-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="LOW">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>spotbugs-annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.github.spotbugs</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>SpotBugs Annotations</value>
+                </evidence>
+                <evidence type="vendor" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>https://spotbugs.github.io/</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>file</source>
+                    <name>name</name>
+                    <value>spotbugs-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>automatic-module-name</name>
+                    <value>com.github.spotbugs.annotations</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>Bundle-Name</name>
+                    <value>spotbugs-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="LOW">
+                    <source>Manifest</source>
+                    <name>bundle-requiredexecutionenvironment</name>
+                    <value>JavaSE-1.8</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>Manifest</source>
+                    <name>bundle-symbolicname</name>
+                    <value>spotbugs-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>artifactid</name>
+                    <value>spotbugs-annotations</value>
+                </evidence>
+                <evidence type="product" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>groupid</name>
+                    <value>com.github.spotbugs</value>
+                </evidence>
+                <evidence type="product" confidence="HIGH">
+                    <source>pom</source>
+                    <name>name</name>
+                    <value>SpotBugs Annotations</value>
+                </evidence>
+                <evidence type="product" confidence="MEDIUM">
+                    <source>pom</source>
+                    <name>url</name>
+                    <value>https://spotbugs.github.io/</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>file</source>
+                    <name>version</name>
+                    <value>4.10.5</value>
+                </evidence>
+                <evidence type="version" confidence="HIGH">
+                    <source>Manifest</source>
+                    <name>Bundle-Version</name>
+                    <value>4.10.5</value>
+                </evidence>
+                <evidence type="version" confidence="HIGHEST">
+                    <source>pom</source>
+                    <name>version</name>
+                    <value>4.10.5</value>
+                </evidence>
+            </evidenceCollected>
+            <identifiers>
+                <package confidence="HIGH">
+                    <id>pkg:maven/com.github.spotbugs/spotbugs-annotations@4.10.5</id>
+                </package>
+            </identifiers>
+        </dependency>
+    </dependencies>
+</analysis>

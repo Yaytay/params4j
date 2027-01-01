@@ -1,0 +1,6 @@
+## Parameters 4 Java Releases
+
+| Release | Site Root | JavaDocs |
+| latest | [latest/project-info.html](https://Yaytay.github.io/params4j/latest/project-info.html) | [latest/apidocs/index.html](https://Yaytay.github.io/params4j/latest/apidocs/index.html) | 
+| 0.2.9 | [0.2.9/project-info.html](https://Yaytay.github.io/params4j/0.2.9/project-info.html) | [0.2.9/apidocs/index.html](https://Yaytay.github.io/params4j/0.2.9/apidocs/index.html) | 
+| 0.2.6 | [0.2.6/project-info.html](https://Yaytay.github.io/params4j/0.2.6/project-info.html) | [0.2.6/apidocs/index.html](https://Yaytay.github.io/params4j/0.2.6/apidocs/index.html) | 
